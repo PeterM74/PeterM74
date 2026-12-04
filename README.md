@@ -29,12 +29,12 @@ Sometimes I lose track of all my personal projects so I use a kanban board to ke
 **Personal board**
 | To Do | Doing | Done |
 | --- | --- | --- |
-| Personal: Project Ruler: 61 | University: Mark literature reviews |  |
-| modulartabler: Implement linked table suppression | Personal: Finish Statistical Rethinking |   |
-| escapeRoom: Improve win/fail notifications | escapeRoom: Add tests |   |
+| Personal: Project Ruler: 61 | Personal: Finish Statistical Rethinking | University: Mark literature reviews |
+| modulartabler: Implement linked table suppression | escapeRoom: Add tests |   |
+| escapeRoom: Improve win/fail notifications |   |   |
 | Personal: Build murder mystery group challenge |   |   |
 
-*Last updated: 2026-12-02 20:04 AEDT*
+*Last updated: 2026-12-05 06:44 AEDT*
 <!--END-->
 
 ### GitHub Projects
