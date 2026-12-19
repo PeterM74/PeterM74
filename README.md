@@ -6,7 +6,7 @@ I'm a **passionate** and experienced health data specialist based in Sydney, Aus
 
 ### Experience
 
-* <!--RPythonExp-->16.7<!--END--> years in R/Python
+* <!--RPythonExp-->16.8<!--END--> years in R/Python
 * <!--HealthAnalysis-->9.3<!--END--> years in health data analysis/science
 * <!--SurgDesign-->8.7<!--END--> years in surgical study design and biostatistics
 * <!--AusHC-->12.8<!--END--> years experience in the Australian healthcare system
@@ -34,7 +34,7 @@ Sometimes I lose track of all my personal projects so I use a kanban board to ke
 | escapeRoom: Improve win/fail notifications |   |   |
 | Personal: Build murder mystery group challenge |   |   |
 
-*Last updated: 2026-12-17 07:18 AEDT*
+*Last updated: 2026-12-20 02:56 AEDT*
 <!--END-->
 
 ### GitHub Projects
